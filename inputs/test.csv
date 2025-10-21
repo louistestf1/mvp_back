@@ -1,0 +1,22 @@
+Category,Subcategory,Type,Amount
+Salaire & Activité professionnelle,Salaire net,Income,8500
+Salaire & Activité professionnelle,Bonus,Income,1000
+Revenus financiers,Dividendes,Income,400
+Revenus financiers,Intérêts,Income,100
+Revenus immobiliers,Loyers reçus,Income,1200
+Rentes & pensions,2e pilier,Income,600
+Autres revenus,Allocations familiales,Income,300
+
+Logement,Loyer,Dépense,2500
+Logement,Électricité & Internet,Dépense,250
+Impôts & contributions,Impôts cantonaux,Dépense,1200
+Assurances,Assurance maladie,Dépense,450
+Alimentation,Supermarché,Dépense,800
+Alimentation,Restaurants,Dépense,300
+Transport,Abonnement CFF,Dépense,150
+Transport,Carburant,Dépense,180
+Loisirs & culture,Voyages,Dépense,400
+Loisirs & culture,Abonnements streaming,Dépense,50
+Épargne & investissements,Versement 3e pilier,Dépense,600
+Santé,Dentiste,Dépense,200
+Autres dépenses,Cadeaux,Dépense,150
